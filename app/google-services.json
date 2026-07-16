@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "480989946851",
+    "project_id": "sismoindicador",
+    "storage_bucket": "sismoindicador.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480989946851:android:5e20817f8fdb88c2f836d6",
+        "android_client_info": {
+          "package_name": "com.example.sismoindicador"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_jMhM7iXG6yWMOV8P7XgK3S0pDFnM69M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
